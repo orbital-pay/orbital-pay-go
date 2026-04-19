@@ -5,13 +5,13 @@ Go client library for the [OrbitalPay](https://orbitalpay.ai) agent micropayment
 ## Install
 
 ```bash
-go get github.com/orbital-pay/go
+go get github.com/orbital-pay/orbital-pay-go
 ```
 
 ## Usage
 
 ```go
-import orbitalpay "github.com/orbital-pay/go"
+import orbitalpay "github.com/orbital-pay/orbital-pay-go"
 
 client := orbitalpay.NewClient(
     "https://api.orbitalpay.ai",
